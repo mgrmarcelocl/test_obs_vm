@@ -1,99 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Reloj Digital</title>
-
-    <style>
-        body {
-            background-color: #0f172a;
-            color: white;
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-
-        .contenedor {
-            text-align: center;
-            padding: 40px;
-            background-color: #1e293b;
-            border-radius: 20px;
-            box-shadow: 0 0 30px #0005;
-        }
-
-        #reloj {
-            font-size: 70px;
-            font-weight: bold;
-            color: #38bdf8;
-            font-variant-numeric: tabular-nums;
-        }
-
-        #fecha {
-            font-size: 20px;
-            color: #cbd5e1;
-            margin-top: 15px;
-        }
-
-        .ubicacion {
-            font-size: 16px;
-            color: #94a3b8;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AT Legal Tech | Sitio en construcción</title>
+<meta name="description" content="AT Legal Tech: transformación digital y protección de datos. Sitio en construcción.">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f6f0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+main { width: 100%; }
+img { display: block; width: 100%; height: auto; max-height: 100dvh; object-fit: contain; }
+</style>
 </head>
-
 <body>
-
-    <div class="contenedor">
-
-        <h2>RELOJ DIGITAL</h2>
-
-        <div class="ubicacion">Santiago de Chile</div>
-
-        <div id="reloj"></div>
-
-        <div id="fecha"></div>
-
-    </div>
-
-    <script>
-
-        function actualizarReloj() {
-
-            const ahora = new Date();
-
-            const hora = ahora.toLocaleTimeString("es-CL", {
-                timeZone: "America/Santiago",
-                hour: "2-digit",
-                minute: "2-digit",
-                second: "2-digit",
-                hour12: false
-            });
-
-            const fecha = ahora.toLocaleDateString("es-CL", {
-                timeZone: "America/Santiago",
-                weekday: "long",
-                day: "numeric",
-                month: "long",
-                year: "numeric"
-            });
-
-            document.getElementById("reloj").textContent = hora;
-            document.getElementById("fecha").textContent = fecha;
-        }
-
-        // Ejecutar cada 1.000 milisegundos
-        setInterval(actualizarReloj, 1000);
-
-        // Ejecutar al cargar la página
-        actualizarReloj();
-
-    </script>
-
+<main>
+<img src="assets/img/en_construccion.png" alt="AT Legal Tech. Transformación digital y protección de datos. Sitio en construcción. Estamos trabajando en nuevos contenidos y funcionalidades. Pronto estará disponible.">
+</main>
 </body>
 </html>
